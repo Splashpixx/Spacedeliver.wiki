@@ -4,7 +4,7 @@ Jedoch geht die Bestellung nicht an den Supermarkt, sondern an eine dritte Perso
 diese Person hat sich im Voraus bei der App registriert und wurde als vertrauenswürdig¹ eingestuft.
 Im Fall, dass die Person den Bestellungsauftrag innerhalb von 20 sec annimmt bekommt er die Liste mit Materialien, die er einkaufen soll.
 Gleichzeitig wird ein von einem Algorithmus ausgerechneter Timer gestartet der dem Besteller zeigt wie lange seine Lieferung in etwa braucht. 
-Benötigt der Lieferant mehr als die angegebene Zeit bekommt er Abzüge von seiner Vergütung außerdem verschlechtert sich sein PersonalScore². <b>
+Benötigt der Lieferant mehr als die angegebene Zeit bekommt er Abzüge von seiner Vergütung außerdem verschlechtert sich sein PersonalScore². <br>
 [ ===== Nicht im Projekt enthalten ======]
 Befindet sich der Lieferant an der Kasse des Supermarktes so muss er nicht mit seinem eigenen Geld zahlen, sondern muss mit der ihm bereitgestellten „wallet Card “ bezahlen.
 Dies ist eine bereitgestellte virtuelle MasterCard die nur genug Geld für den Einkauf besitzt.
