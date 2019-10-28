@@ -5,7 +5,7 @@ diese Person hat sich im Voraus bei der App registriert und wurde als vertrauens
 Im Fall, dass die Person den Bestellungsauftrag innerhalb von 20 sec annimmt bekommt er die Liste mit Materialien, die er einkaufen soll.
 Gleichzeitig wird ein von einem Algorithmus ausgerechneter Timer gestartet der dem Besteller zeigt wie lange seine Lieferung in etwa braucht. 
 Benötigt der Lieferant mehr als die angegebene Zeit bekommt er Abzüge von seiner Vergütung außerdem verschlechtert sich sein PersonalScore². <br>
-<div color=red>[ ===== Nicht im Projekt enthalten ======]</div>
+[ ===== Nicht im Projekt enthalten ======]
 Befindet sich der Lieferant an der Kasse des Supermarktes so muss er nicht mit seinem eigenen Geld zahlen, sondern muss mit der ihm bereitgestellten „wallet Card “ bezahlen.
 Dies ist eine bereitgestellte virtuelle MasterCard die nur genug Geld für den Einkauf besitzt.
 Dies funktioniert wie folgt: Die bestellende Person hat ihr PayPal/Master Card mit seinem account verlinkt, sobald er auf bestellen drückt wird dieser Betrag bei ihm abgebucht und das System schreibt dem Lieferanten den Betrag gut den er benötigt.
