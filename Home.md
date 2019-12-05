@@ -12,3 +12,5 @@ Erst nachdem das System eine Wert Veränderung bei der bereitgestellten „walle
 Nachdem der Lieferant bezahlt hat bekommt der Kunde ein Status update und kann per GPS sehn wo sich der Lieferant befindet, gleichzeitig wird ein von einem Algorithmus ausgerechneter Timer gestartet der dem Besteller zeigt wie lange seine Lieferung in etwa braucht. Benötigt der Lieferant mehr als die angegebene Zeit bekommt er Abzüge von seiner Vergütung außerdem verschlechtert sich sein PersonalScore². <br>
  [ ===== wieder im Projekt enthalten =====]<br>
 Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Botton, danach kann der Kunde bestätigen ob seine wahre vollständig angekommen ist und gegebenenfalls Trinkgeld geben.
+
+![](https://i.ibb.co/whV4GqK/Bildschirmfoto-2019-12-05-um-17-05-30.png)
