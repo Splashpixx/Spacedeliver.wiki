@@ -13,9 +13,11 @@ Nachdem der Lieferant bezahlt hat bekommt der Kunde ein Status update und kann p
  [ ===== wieder im Projekt enthalten =====]<br>
 Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Botton, danach kann der Kunde bestätigen ob seine wahre vollständig angekommen ist und gegebenenfalls Trinkgeld geben.
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Thema | Radhouan | Domenic |
 | :---         |     :---:      |    :---:      |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Modelle   | 30     | 70    |
+| Anwendungslogik    | 100       | 0      |
+| Modellierung der Schnittstelle    | 0       | 100      |
+| Externer Web Service    | 0       | 100      |
 
 ![](https://i.ibb.co/whV4GqK/Bildschirmfoto-2019-12-05-um-17-05-30.png)
