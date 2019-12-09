@@ -20,4 +20,3 @@ Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Bot
 | Modellierung der Schnittstelle    | 0       | 100      |
 | Externer Web Service    | 0       | 100      |
 
-![](https://i.ibb.co/whV4GqK/Bildschirmfoto-2019-12-05-um-17-05-30.png)
