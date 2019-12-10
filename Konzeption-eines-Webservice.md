@@ -59,5 +59,16 @@ https://developer.paypal.com/docs/api/overview/
 Es wurde auch noch überlegt Security APIs wie OAuth2.0. oder PhishTank zu benutzen, jedoch wurde das aus Komplexitätsgründen verworfen.
 
 
-
 ## PROOF-OF-CONCEPT
+
+HERE 
+### Beschreibung
+Standortabfrage eines Einkaufhelfers um ihm den bestmöglichen einkaufsladen zu zeigen, des weiteren wird die Standortabfrage benutz um dem Kunden eine ungefähre Ankunftszeit mitzuteilen.
+### Exit-Kriterien
+Erfolgreicher GPS empfang
+### Fail-Kriterien
+* Kein Gps Signal
+* Funkloch
+* Ändern der Allow to access eigenschaft (IOS only)
+### Fallbacks
+Benutze den Letzten Standort um herauszufinden wo sich die Person ungefähr aufhält.
