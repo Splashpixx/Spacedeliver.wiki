@@ -56,13 +56,7 @@ beim Austausch von Nachricht werden keine Informationen über den Zustand gespei
 
 ## *REST-Tabelle*
 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
------------- | -------------  | ------------ | ------------- | ------------ | ------------ 
-/Item | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Items
-/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten Items
-/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt ein neues Item hinzu
-/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
-/Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
+### Produkte  
 
 Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
 ------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
@@ -72,10 +66,22 @@ Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes |
 /Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
 /Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
 
+### User  
+
 Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
 ------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
-/Item | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Items
-/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten Items
-/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt ein neues Item hinzu
-/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
-/Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
+/User | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Usern
+/User/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten User
+/User | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt einen neuen User hinzu
+/User/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert User Daten
+/User/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt einen User
+
+### Bestellung  
+
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
+------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
+/Bestellung | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Bestellung
+/Bestellung/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information einer bestimmten Bestellung
+/Bestellung | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Erstellt eine neue Bestellung
+/Bestellung/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Bestellung Daten
+/Bestellung/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt eine Bestellung
