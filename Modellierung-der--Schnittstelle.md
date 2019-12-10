@@ -85,3 +85,13 @@ Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes |
 /Bestellung | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Erstellt eine neue Bestellung
 /Bestellung/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Bestellung Daten
 /Bestellung/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt eine Bestellung
+
+## *Benutzte HTTP Statuscodes*
+
+Code | Bedeutung | Erläuterung 
+------------ | -------------  | ------------ 
+200| OK | Die Anfrage wurde erfolgreich verarbeitet, die Antwort enthält weitere Informationen | 
+201| Created | Die Anfrage wurde erfolgreiche verarbeitet und als Ergebnis wurde eine neue Ressource angelegt, deren URI sich in einem Location-Header befindet | 
+204| No content | Der Server liefert nur Metadaten, Keine Dateien | 
+404| Not found | Der Server kennt keine Ressource mit dieser URI | 
+500 | Internal Server Error | Ein nicht näher spezifischer interner Fehler ist bei der Verarbeitung im Server aufgetreten. Dies ist der „harmloseste“ aller Fehlermeldungen – sie erlaubt dem Clienten keinerlei Rückschluss auf die Art des Fehlers |
