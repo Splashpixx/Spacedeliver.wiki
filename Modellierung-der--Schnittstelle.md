@@ -58,8 +58,8 @@ beim Austausch von Nachricht werden keine Informationen über den Zustand gespei
 
 Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
 ------------ | -------------  | ------------ | ------------- | ------------ 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
+/Item | GET |  | Applikation/JSON | 200, 500 
+/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 
+/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500
+/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 
+/Item/{id} | DELETE | Applikation/JSON | | 200, 500 
