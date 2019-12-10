@@ -56,10 +56,26 @@ beim Austausch von Nachricht werden keine Informationen über den Zustand gespei
 
 ## *REST-Tabelle*
 
-Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
------------- | -------------  | ------------ | ------------- | ------------ 
-/Item | GET |  | Applikation/JSON | 200, 500 
-/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 
-/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500
-/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 
-/Item/{id} | DELETE | Applikation/JSON | | 200, 500 
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
+------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
+/Item | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Items
+/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten Items
+/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt ein neues Item hinzu
+/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
+/Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
+
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
+------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
+/Item | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Items
+/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten Items
+/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt ein neues Item hinzu
+/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
+/Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
+
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes | Semantik
+------------ | -------------  | ------------ | ------------- | ------------ | ------------ 
+/Item | GET |  | Applikation/JSON | 200, 500 | Informationen von allen Items
+/Item/{id} | GET |  | Applikation/JSON | 200, 404, 500 | Information eines bestimmten Items
+/Item | POST | Applikation/JSON | Applikation/JSON | 200,201,500 | Fügt ein neues Item hinzu
+/Item/{id} | PUT | Applikation/JSON | | 200, 201, 204, 500 | Aktualisiert Item Daten
+/Item/{id} | DELETE | Applikation/JSON | | 200, 500 | Entfernt ein Item
