@@ -1,9 +1,10 @@
-# Ressourcen
+## *Ressourcen*
 
 Die Ressourcendefinition wurde von unserem überarbeitetem Domeinmodell sowie unserer Projektbeschreibung abgeleitet.
 Da unser Domainmodell einen Kreislauf besaß war es einfacher die einzelnen Ressource herauszuleiten. 
 Links oben konnte man bei dem Nutzer/in anfangen (Ressource: Kunde) der eine Bestellung tätigt (Ressource: Bestellung) die daraufhin an einem Lieferanten (Ressource: Lieferant). Nachdem der Lieferant die Bestellung annimmt bekommt er eine Liste an verfügbaren Einkaufsläden, die für die Bestellung am geeignetsten sind (Ressource: Einkaufsladen).
 Des weiteren konnte man die Ressource Produkte aus der Bestellung Ressource ableiten.
+
 
 
 * Nutzer
@@ -35,3 +36,30 @@ Des weiteren konnte man die Ressource Produkte aus der Bestellung Ressource able
   * Produkt
   * Gesamtpreis
   *Gewicht
+
+
+## *Path / Quarry parameter und Primär-/Subressourcen sowie Listenresourcen*
+
+Wir Benutzen Quarry-parameter, um z.b in Items nach Produkten einer Bestimmten Art zu suchen.
+Der Server liefert dann eine Liste aller Produkten, die mit der Art übereinstimmen.
+Da wir in unserer Anwendung mehr als eine Zielgruppe haben besitzt die Ressource Nutzer zum einen die Sub Ressource Kunde sowie die Sub Ressource Lieferant. Es wurde auch noch überlegt ob man bei der Primärressource „Produkte“, Art als Sub Ressource macht jedoch ist das weniger sinnvoll da es nachher nur aus einer ID und einem Schlüsselwort bestehen würde.
+
+## *REST-Prinzipien in Bezug auf Spacedeliver*
+
+„REST APIs must be hypertext-driven“ betont Roy Fielding in einem Blog-Beitragx1 und um das zu schaffen orientierten wir und am Richardson Maturity Modelx2, Dabei haben wir folgende Punkte umgesetzt:
+1.	Jede Ressource hat seine eigene URL
+2.	Jede Ressource hat eine oder mehrere Repräsentationen vorgesehen, die über das Internet übertragen werden können
+3.	In jeder REST- Nachricht sind alle Informationen enthalten, die der Server/Client benötigt, um die Nachricht richtig interpretieren zu können.
+beim Austausch von Nachricht werden keine Informationen über den Zustand gespeichert
+4.	Alle Ressourcen haben ein gleichmäßigen Satz von CRUD-Operationen (Create, Read, Update, Delete)
+5.	Hypermedia Mit der Repräsentation einer Ressource wird auch auf Links anderer Ressourcen-Entitäten referenziert, die für den Ablauf des weiteren Dialoges wichtig sind
+
+## *REST-Tabelle*
+
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
+------------ | -------------  | ------------ | ------------- | ------------ 
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
+Ressource | Methode | Content-type(req) | Content-type(res) | HTTP Statuscodes 
