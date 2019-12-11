@@ -95,3 +95,13 @@ Code | Bedeutung | Erläuterung
 204| No content | Der Server liefert nur Metadaten, Keine Dateien | 
 404| Not found | Der Server kennt keine Ressource mit dieser URI | 
 500 | Internal Server Error | Ein nicht näher spezifischer interner Fehler ist bei der Verarbeitung im Server aufgetreten. Dies ist der „harmloseste“ aller Fehlermeldungen – sie erlaubt dem Clienten keinerlei Rückschluss auf die Art des Fehlers |
+
+## *Alternative REST* 
+
+Als alternative zu REST gibt es GraphQL, eine von Facebook entwickelte SQL-ähnliche Laufzeitumgebung, die seit 2017 eine OWFa-1.0 Lizenz besitzt (Open Web Fundation).
+Aus mehreren Webseiten konnte man rauslesen, dass GraphQL eine ernstzunehmende Alternative zu Rest sein kann, da man mit einem einzigen Quarry Zugriff auf alle genwünschten Daten zugreifen kann was bei der steigenden Komplexität der heutigen Web Applikationen von großem Vorteil sein kann.
+Die GraphQL-Serverinstanz liefert bei einer Abfrage nur die exakt definierten Informationen damit nicht mehr Daten als benötigt über die Schnittstelle versendet werden.
+Aus diesem Grund wird GraphQL auch als wesentlich präziser und effizienter als REST betitelt.
+Was sich zuerst schön und gut anhört kann im Nachhinein zu Starken Sicherheitsproblemem führen da man bei Offene APIs das Abfrageverhalten nicht kontrollieren kann.
+Deshalb kann es passieren, dass durch eine zu hohe Anzahl von Quarry der Server in die Knie geht.
+Was auch noch zu erwähnen ist, ist dass die Implementierung eines Caching-Verfahrens für nicht veränderliche abfragen Komplexer als mit REST ist, da REST durch die Chaching-Methoder der http-Spezifikation zwischenspeichert.
