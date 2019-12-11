@@ -96,7 +96,7 @@ Code | Bedeutung | Erläuterung
 404| Not found | Der Server kennt keine Ressource mit dieser URI | 
 500 | Internal Server Error | Ein nicht näher spezifischer interner Fehler ist bei der Verarbeitung im Server aufgetreten. Dies ist der „harmloseste“ aller Fehlermeldungen – sie erlaubt dem Clienten keinerlei Rückschluss auf die Art des Fehlers |
 
-## *Alternative REST* 
+## *Alternative zu REST* 
 
 Als alternative zu REST gibt es GraphQL, eine von Facebook entwickelte SQL-ähnliche Laufzeitumgebung, die seit 2017 eine OWFa-1.0 Lizenz besitzt (Open Web Fundation).
 Aus mehreren Webseiten konnte man rauslesen, dass GraphQL eine ernstzunehmende Alternative zu Rest sein kann, da man mit einem einzigen Quarry Zugriff auf alle genwünschten Daten zugreifen kann was bei der steigenden Komplexität der heutigen Web Applikationen von großem Vorteil sein kann.
