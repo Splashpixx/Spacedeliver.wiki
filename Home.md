@@ -22,5 +22,4 @@ Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Bot
 | Externe API Mastercard    | 0       | 0      |
 | Externe API Stripe    | 0       | 0      |
 | Externe API Mailgun    | 0       | 0      |
-| Dienstnutzer Funktionen    | 0       |0      |
 
