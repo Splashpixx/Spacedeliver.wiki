@@ -18,8 +18,8 @@ Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Bot
 | Externer Web Service    | 0       | 100      |
 | Server Script    | 0       | 100      |
 | Json. Einrichtung    | 0       | 100      |
-| Handlers    | 0       | 90      |
+| Handlers    | 0       | 99      |
 | Externe API Mastercard    | 0       | 0      |
-| Externe API Stripe    | 0       | 0      |
-| Externe API Mailgun    | 0       | 0      |
+| Externe API Stripe    | 0       | 100      |
+| Externe API Mailgun    | 0       | 100      |
 
