@@ -18,6 +18,9 @@ Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Bot
 | Externer Web Service    | 0       | 100      |
 | Server.js    | 0       | 100      |
 | config.js    | 0       | 100      |
+| data.js    | 0       | 100      |
+| helpers.js    | 0       | 100      |
+| handlers.js    | 5       | 95      |
 | Json. "Einrichtung"    | 0       | 100      |
 | User-Handlers    | 0       | 100      |
 | token-Handlers    | 0       | 100      |
