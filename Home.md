@@ -16,9 +16,14 @@ Nachdem der Lieferant die Bestellung abgegeben hat drückt er den [Deliverd] Bot
 | Anwendungslogik    | 100       | 0      |
 | Modellierung der Schnittstelle    | 0       | 100      |
 | Externer Web Service    | 0       | 100      |
-| Server Script    | 0       | 100      |
-| Json. Einrichtung    | 0       | 100      |
-| Handlers    | 0       | 99      |
+| Server.js    | 0       | 100      |
+| config.js    | 0       | 100      |
+| Json. "Einrichtung"    | 0       | 100      |
+| User-Handlers    | 0       | 100      |
+| token-Handlers    | 0       | 100      |
+| Cart-Handlers    | 0       | 100      |
+| Menue-Handlers    | 0       | 100      |
+| Purchase-Handlers    | 0       | 100      |
 | Externe API Mastercard    | 0       | 0      |
 | Externe API Stripe    | 0       | 100      |
 | Externe API Mailgun    | 0       | 100      |
